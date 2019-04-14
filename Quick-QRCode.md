@@ -1,7 +1,7 @@
 # Instructions for use "Quick QRCode"
 
 1. What is the "Quick QRCode"?
-    * A modern, minimalist Chrome QR code generation and parsing plugin，Hereinafter referred to as "plug-in". [中文版本]()
+    * A modern, minimalist Chrome QR code generation and parsing plugin，Hereinafter referred to as "plug-in". [中文版本](https://github.com/bailinx/quick-qrcode/wiki/%E6%9E%81%E9%80%9F%E4%BA%8C%E7%BB%B4%E7%A0%81)
 2. How to install the plug-in?
     * Download via the chrome app center: [https://chrome.google.com/webstore/detail/quick-qrcode/eefoinodjigoedmfjkbikmdhecggljgc](https://chrome.google.com/webstore/detail/quick-qrcode/eefoinodjigoedmfjkbikmdhecggljgc)
     * Download crx file for local installation: [https://cdn.66tools.com/extension/chrome_qrcode_update.xml](https://cdn.66tools.com/extension/chrome_qrcode_update.xml)
